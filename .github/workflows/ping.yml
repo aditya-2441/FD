@@ -1,0 +1,11 @@
+name: Runner Ping Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test runner connectivity
+        run: echo "Runner picked up the job successfully at $(date -u)"
